@@ -2,15 +2,13 @@
 
 A new UX portfolio for Timothy Chiu, built from the ground up with a cohesive personal identity, clear case-study storytelling, and accessible interactions.
 
-**Status:** Discovery and creative direction. The website itself has not been built yet.
+**Status:** Blank-slate discovery. No identity, visual direction, or symbolic theme has been selected. The website itself has not been built yet.
 
-[Previous portfolio](https://timothychiu.com/)
+[Previous portfolio — established case-study work only](https://timothychiu.com/)
 
 ## Project intent
 
-Explore how my professional interest in making complex information understandable can connect with my personal interests in photography, storytelling, and jazz. The new portfolio should communicate both who I am and how I approach design.
-
-Working creative thesis (draft): **Finding meaning in complexity.**
+Create a new portfolio identity from scratch, based exclusively on newly supplied self-reflection and inspiration. The previous portfolio is a source for established case-study facts, approved materials, roles, and outcomes only. Do not use its old visual language, About page, positioning, inferred interests, identity words, or thematic context as creative inputs.
 
 ## Creative discovery
 
@@ -20,14 +18,14 @@ The first milestone is a bridged inspiration system: a personal word cloud and a
 - [Art and design inspiration](discovery/inspiration.md)
 - [Symbolic directions and evaluation](discovery/symbolic-theme.md)
 
-All creative directions are proposals to validate, not approved design decisions.
+All three discovery artifacts start empty. Populate them with new inputs from Tim before proposing any symbolic direction. Keep case-study content separate from identity discovery.
 
 ## Roadmap
 
 ### 1. Discovery and identity
-- [ ] Audit previous portfolio and identify transferable work and evidence.
+- [ ] Inventory established case-study work and approved supporting evidence only.
 - [ ] Define the target roles, audience, and desired impression.
-- [ ] Refine the personal word cloud.
+- [ ] Create the personal word cloud from newly supplied words.
 - [ ] Collect and annotate personally meaningful art and design references.
 - [ ] Bridge the word cloud with visual inspiration.
 - [ ] Explore and compare original symbolic directions.
