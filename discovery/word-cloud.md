@@ -1,27 +1,20 @@
 # Personal word cloud
 
-Status: draft — to validate with Tim.
+Status: blank slate — awaiting new input directly from Tim.
 
-The current portfolio emphasizes clear communication, accessible experiences, and systems thinking. The About page introduces photography, city life, storytelling, and jazz as personal interests.
+Do not derive words, weightings, personality traits, or interests from the previous portfolio or its About page. No words or identity anchors have been selected.
 
-## Proposed hierarchy
+## Fresh input
 
-| Emphasis | Words |
-| --- | --- |
-| Primary | Clarity · Observation · Care |
-| Secondary | Systems · Signal · Rhythm · Curiosity |
-| Supporting | Precision · Storytelling · Discovery · Intentionality · Simplicity · Insight |
+| Word or phrase | Why it resonates | Relative importance (optional) |
+| --- | --- | --- |
+| | | |
 
-The hierarchy is suggested emphasis, not a count of word frequency.
+## Process
 
-## Exercise
+- [ ] Gather new words from Tim without referring to the previous portfolio.
+- [ ] Cluster the supplied words without assigning meaning prematurely.
+- [ ] Ask Tim to confirm the clusters and emphasis.
+- [ ] Visualize the confirmed words as a word cloud.
 
-- [ ] Add personal words that are unrelated to work.
-- [ ] Select 5–7 anchor words that feel authentic.
-- [ ] For each word, record a specific personal memory or example.
-- [ ] Identify a form, object, image, or sound that represents each word.
-- [ ] Remove words that feel generic or aspirational rather than true.
-
-Deliverable: a refined visual word cloud with annotated anchors.
-
-Source: [Previous portfolio](https://timothychiu.com/).
+Deliverable: a word cloud based exclusively on confirmed new inputs.
