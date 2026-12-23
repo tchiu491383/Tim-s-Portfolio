@@ -1,34 +1,28 @@
 # Symbolic theme exploration
 
-Status: proposed directions; no final selection.
+Status: blank slate — no thesis, metaphor, direction, motif, or aesthetic selected.
 
-Working thesis: **Finding meaning in complexity.**
+Do not infer the new identity from the previous portfolio, including its existing case-study themes. Established case studies will be retained as work content only.
 
-The goal is to bridge the professional focus on clear, humane design with personal interests in observation, photography and jazz.
+## Prerequisites
 
-| Direction | Symbolic meaning | Visual translation | Risk |
-| --- | --- | --- | --- |
-| Focus | The attentive observer | Original photography, framing, deliberate crop, editorial hierarchy | Could resemble a photography portfolio more than UX |
-| Signal | Making the meaningful information visible | Scattered elements resolving into clear structure; modular composition and selective emphasis | Could feel like a generic data brand |
-| Rhythm | Structure and improvisation | A steady grid with variation, deliberate pacing, recurring forms | Excess motion or irregularity could harm usability |
+- [ ] Complete the new, self-authored word cloud.
+- [ ] Collect and validate fresh inspiration references.
+- [ ] Identify connections between these two new artifacts with Tim.
+- [ ] Ask Tim for feedback before proposing symbolic directions.
+
+## Concept template (repeat for each candidate)
+
+- Working name:
+- Meaning:
+- Supporting new word-cloud anchors:
+- Supporting new inspiration references:
+- Potential visual expression:
+- Tradeoffs:
+- Tim's feedback:
 
 ## Evaluation
 
-Score each direction from 1–5 on authenticity, relevance to UX work, distinctiveness, accessibility/usability, and versatility. Record a reason and a risk for every direction; do not select by score alone.
+When candidates exist, compare personal authenticity, distinctive expression, accessibility, usability, and versatility. Select a direction only with Tim's approval.
 
-## Shared principles to test
-
-- Clear typographic hierarchy and navigation.
-- Original imagery with purposeful framing.
-- A disciplined grid with restrained, meaningful variation.
-- No motion required to understand the portfolio.
-- Work and results remain the primary content; the motif supports the story.
-
-## Next actions
-
-- [ ] Validate anchor words and references with Tim.
-- [ ] Create one homepage study and one case-study layout for the strongest two directions.
-- [ ] Review the designs for authenticity and usability.
-- [ ] Select a symbolic theme and document the identity rules.
-
-The direction is provisional until Tim approves it.
+No creative direction is currently in effect.
